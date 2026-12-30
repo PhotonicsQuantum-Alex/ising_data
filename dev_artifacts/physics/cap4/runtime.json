@@ -1,0 +1,34 @@
+{
+  "command": [
+    "scripts/analysis/cap_sweep.py",
+    "dev_artifacts/physics/cap4",
+    "--device",
+    "cuda:0",
+    "--widths",
+    "28"
+  ],
+  "run_id": "cap4",
+  "git": "64fa9c54f9839826da69be6693d0680871455e94",
+  "start": 1798522596.5540571,
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "numpy": "2.4.4",
+  "torch": "2.11.0+cu128",
+  "platform": "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.35",
+  "device": "cuda:0",
+  "scheduled": 15,
+  "failed": 0,
+  "completed": 15,
+  "fingerprints": {
+    "cap_sweep.py": "8c15e9e26ced3e457ed6416eb3153446f5c309a863b96a1e4c35b0d0b4eadc66",
+    "cap_spec.json": "b012d3c726ec5e925735f471da97d2b05b552aadf2a8d3f63016adfcd7791979",
+    "tower_check.py": "d6f8684661f87f3e36ec42164120f853f6a899e9638e4cb36975935ccdb9f651",
+    "critical_check.py": "7b1b4ea399997c29f10aaa4b56d14e5d589341c483b4d5ee1b5c39f979c09212"
+  },
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "cuda": "12.8",
+  "end": 1798522943.884284,
+  "cpu": 347.832004503,
+  "peak_kib": 1166368,
+  "bytes_gpu": 13296074752,
+  "sha256": "fd8d9464338d81dfa5aee6e29a15fc3736861a96aed2597eff7d063b6c392013"
+}

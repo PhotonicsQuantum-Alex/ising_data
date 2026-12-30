@@ -1,0 +1,13 @@
+{
+  "end": "2026-12-28T19:49:26.772751+00:00",
+  "scheduled": 18,
+  "records": 18,
+  "failed": 0,
+  "abstained": 0,
+  "accepted": null,
+  "missed": 0,
+  "wall": 3.849172998103313,
+  "cpu": 3.9032060000000004,
+  "peak_process_KiB": 453752,
+  "raw_sha256": "620e9e461f5c9d114c51399fea99608f6ee7408ee6e1137912b31c9a4daeebdc"
+}

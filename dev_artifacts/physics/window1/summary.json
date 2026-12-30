@@ -1,0 +1,43 @@
+{
+  "run_id": "window1",
+  "task_id": "P3-window",
+  "command": [
+    "/root/miniconda3/envs/cape2027-final/bin/python",
+    "scripts/analysis/window_check.py",
+    "dev_artifacts/physics/window1"
+  ],
+  "start": 1798496140.447653,
+  "end": 1798496145.4369624,
+  "resources": {
+    "wall_seconds": 4.989310026168823,
+    "cpu_seconds": 5.186569095,
+    "peak_kib": 70316
+  },
+  "environment": [
+    "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.35",
+    "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "2.4.4",
+    "1.17.0"
+  ],
+  "commit": "9d2b9c27e2afaa7575effe6293dd16cebd2f2258",
+  "fingerprints": {
+    "dev_artifacts/physics/window_spec.json": "4e963e0057ec26d82e8fec0b4b99a7940c26624ad55611f1ef65bd09cd98d5fa",
+    "dev_artifacts/physics/endpoints1/raw.jsonl": "982d53f13f9b6c0b7a675f70b67eae4e360a63ed26fadb0f9e95b2ada01168c6",
+    "scripts/analysis/window_check.py": "4752a4e45bd6a84c52ea072a5360b543f2b2b6944d0bbd52ae3280172a1526d1",
+    "scripts/analysis/critical_check.py": "7b1b4ea399997c29f10aaa4b56d14e5d589341c483b4d5ee1b5c39f979c09212",
+    "scripts/analysis/tower_check.py": "d6f8684661f87f3e36ec42164120f853f6a899e9638e4cb36975935ccdb9f651",
+    "scripts/analysis/endpoints.py": "ba72f9d802b1023962835a9de31326a1e60308f7ebe6b635e0884793dd3aaf88"
+  },
+  "scheduled": 18,
+  "completed": 18,
+  "failed": 0,
+  "skipped": 0,
+  "accepted": 0,
+  "abstained": 0,
+  "status": "completed",
+  "stop_reason": "all jobs",
+  "outputs": {
+    "dev_artifacts/physics/window1/raw.jsonl": "386192bf93d6c1e19f006afd178bcd285ec4f655d1693a867effe49bc93572bc"
+  },
+  "log": "dev_artifacts/physics/window1/summary.json"
+}

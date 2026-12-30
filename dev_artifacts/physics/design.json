@@ -1,0 +1,16 @@
+{
+ "study":"layer-response-v1",
+ "pilot":"independent four by four grids 801,802 and historical S3, before confirmation",
+ "confirmatory":"open square grids, opposite corners. Independent weights uniform [0.5,1.5), either positive or independent equiprobable signs. Reuse a graph across temperatures. Stable exact reference by column transfer. No selection by sign or size of answer.",
+ "sizes":[4,6,8],
+ "ensembles":["ferro","signed"],
+ "beta":[0.04,0.12,0.24,0.44],
+ "graph_seed":"910000 + 1000*size + 100*ensemble_index + i",
+ "ids":[0,31],
+ "repeats":8,
+ "draws":4096,
+ "primary":"beta=.12 L=6 per ensemble median graph relative RMSE over independent repetitions, controlled vs plain layer mean ratio and endpoint conditioning under common uniform importance draws, 10000 paired graph bootstrap percentile intervals on ratio of medians. Exact zeros use absolute error only. Nonfinite endpoint counts as failure.",
+ "secondary":"all cells, sign and relative error <= .05, absolute error, effective sample size, raw uniform importance, shortest beta and tanh path sums. Statistical efficiency per uniform draw, no wall time claim.",
+ "qec":"S3 all 72 x 5 paired seeds. Reconstruct sector permutation controls on S3 and S0 at fixed budget. Direct unnormalized layer estimator on original detector matrix, BFS from each marked vertex select most odd cuts then lowest source, 4096 uniform draws. Include leading control only for two terminals including ghost. Compare with direct uniform Fourier, raw pairing, exact DP. No learned gate.",
+ "budget":"6h wall upper bound, target <20 min computation. No remote or accelerator."
+}

@@ -1,0 +1,31 @@
+{
+  "run_id": "exact_gate1",
+  "start": 1798522860.8274071,
+  "command": [
+    "scripts/analysis/exact_gate.py",
+    "dev_artifacts/physics/exact_gate1"
+  ],
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "numpy": "2.4.4",
+  "platform": "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.35",
+  "scheduled": 72,
+  "git": "9ea1cb222a3f305e36e3922dcecd463659368f95",
+  "fingerprints": {
+    "exact_gate.py": "81fe3658528f3e9b8f0621c36b234008a0797f6ee29422c0249bd60a674d3e2d",
+    "exact_gate_spec.json": "15a81250b7f1eb8379be0ee8992d6a6b59bfff7eed9b2b21d6f45caf4e04a090",
+    "raw.jsonl": "bb3fe3231ce1a6a9902f33ba209de92f9b3b263011e9d68e7cc5de09ca5cfdf0",
+    "s3_qec_test.yaml": "9af9c52145293b449e62fe446c10a03a82f2d5ddc7618fc982e27f0dd848a2ba",
+    "repetition_r2d2.yaml": "f9f1211e1d7f5f3198bda76681f66752e229f014a43759cf8fe253464e049d3d",
+    "repetition_r3d3.yaml": "3d163e83cdc8b8a6d284c6f0428c987e34eff85428572ca6f00343f5449693e3",
+    "repetition_r4d4.yaml": "0123e9284141d1765df1b5d69484eb4fa311f8b357f7dc1079ac58a29402fb67",
+    "layer_response.py": "85afea7d8e110a485636a862b076fffeae1b57e062838c7bcaebc36736db0e75"
+  },
+  "completed": 72,
+  "failed": 0,
+  "accepted": 72,
+  "abstained": 0,
+  "end": 1798522866.0675244,
+  "cpu": 5.54010115,
+  "peak_kib": 134652,
+  "sha256": "8e7c34ed58c63dda2a09c8d2c67620b5d60a1c6f30cdbf0aff652be0042c8160"
+}

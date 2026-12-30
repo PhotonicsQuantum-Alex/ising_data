@@ -1,0 +1,39 @@
+{
+  "run_id": "cylinder1",
+  "task_id": "P3-cylinder",
+  "command": [
+    "/root/miniconda3/envs/cape2027-final/bin/python",
+    "scripts/analysis/cylinder_check.py",
+    "dev_artifacts/physics/cylinder1"
+  ],
+  "start": 1798498339.9104652,
+  "end": 1798498346.1605215,
+  "resources": {
+    "wall_seconds": 6.250056266784668,
+    "cpu_seconds": 6.339990606,
+    "peak_kib": 598328
+  },
+  "environment": [
+    "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.35",
+    "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "2.4.4",
+    "1.3.0"
+  ],
+  "commit": "25188ca7ad9cb9fa2695c564edf350b436663f6e",
+  "fingerprints": {
+    "dev_artifacts/physics/cylinder_spec.json": "d4bb21814f0abd0319be68780f401077bd3f9e7e0ccba761ce3e3aa09ba96547",
+    "scripts/analysis/cylinder_check.py": "133f01b4edb9ddbf52fc68749a85cb404c39c00cebbfbd9ce9b237faec574630"
+  },
+  "scheduled": 21,
+  "completed": 21,
+  "failed": 0,
+  "skipped": 0,
+  "accepted": 0,
+  "abstained": 0,
+  "status": "completed",
+  "stop_reason": "all jobs",
+  "outputs": {
+    "dev_artifacts/physics/cylinder1/raw.jsonl": "1d3cef08cc3c974034448de428b58942c77d6dd2073b40f5417c377b8aeb8bb7"
+  },
+  "log": "dev_artifacts/physics/cylinder1/summary.json"
+}

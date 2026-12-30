@@ -1,0 +1,15 @@
+{
+ "version":"cut-parity-1",
+ "basis":"High temperature conditional layer expansion. Recover paths that cross any cut three times, even cuts twice. First omitted numerator degree at least d+4 on bipartite opposite corners. Test improvement over both path sums and Bethe linear response. Lattice costs polynomial at fixed cap for no internal edges. Potential low-temperature bias and small signed denominators.",
+ "pilot":"L=4 seeds 801,802 plus historical S3 direct probability QEC, compare b=0,1,2. Never use references in constructing layers.",
+ "test":"open square grids, opposite corners, uniform [.5,1.5) edge magnitudes, optional iid fair signs as in grid1. New independent graphs, single realization per graph shared across temperatures.",
+ "sizes":[6,10,14],
+ "ensembles":["ferro","signed"],
+ "beta":[0.04,0.12,0.24,0.44],
+ "graph_seed":"2180000 + 1000*size + 100*ensemble_index + i",
+ "ids":[0,31],
+ "methods":["leading","paths","bethe","excess2","cut1"],
+ "primary":"L=10 beta .24 each sign ensemble, paired difference in median absolute relative error and 95 percent graph percentile bootstrap, cut1 against all four methods. excess2 retains all terms of total degree <= d+2 in numerator, 2 in denominator in tanh variables. Bethe is inverse Bethe Hessian st correlation; report indefinite cases.",
+ "secondary":"all cells, relative .05 success, absolute errors, wall time, number of retained local configurations. Stable exact parity transfer. Exact zeros scored separately. Keep all exceptions.",
+ "budget":"6h cumulative maximum, expected <10 min. CPU only."
+}

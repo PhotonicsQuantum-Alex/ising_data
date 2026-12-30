@@ -1,0 +1,1 @@
+{"task":"All anisotropic scan contrasts at absolute level <=1e-12. Expect strictly positive full minus truncated gaps. Recheck by decimal occupation transfer power iteration to 1e-32 spread at 55 decimal digits, cap 4000 iterations. No numerical certification. Pilot W8. No new parameters."}

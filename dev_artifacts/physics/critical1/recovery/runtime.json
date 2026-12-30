@@ -1,0 +1,22 @@
+{
+  "start": 1798489373.0156424,
+  "command": [
+    "/root/miniconda3/envs/cape2027-final/bin/python",
+    "dev_artifacts/physics/critical1/recovery/run.py"
+  ],
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "numpy": "2.4.4",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.35",
+  "git": "21b0859d84aa709e24207a86e21bf87dc79f99a2",
+  "fingerprints": {
+    "design.json": "6fedbc516598baf82d138e32c53e1b50598617f56b6e56e05ba5c5be637c42c3",
+    "run.py": "d37a73d83321f0873ea86dfe87badaa1113b8fa09b5598d86ca1ae29bf1e5486",
+    "critical_check.py": "7b1b4ea399997c29f10aaa4b56d14e5d589341c483b4d5ee1b5c39f979c09212"
+  },
+  "threads": 1,
+  "end": 1798489380.5048025,
+  "cpu": 7.684610737,
+  "peak_KiB": 455936,
+  "sha256": "5281c6e4903474a728ce8ff81afaf51f2c88fefd7f0d39db6b81eec8c95262b0"
+}

@@ -1,0 +1,8 @@
+{
+  "id":"ising_bridge_1230", "baseline":"d065068",
+  "question":"Do direct occupation matrices and exterior-algebra projections give the same two identities and stored roots? How do adjacent-cap separation and log-root loss compare at finite W?",
+  "algebra":"Build T from path parities, independently construct signed exterior creation, the even Perron vector, both projection equations on a full site basis. Test max absolute component and log-root discrepancy, fail on nonfinite or >1e-10. Include empty lower blocks and full caps.",
+  "smoke":"W=4, S=1, b=0..2", "grid":"S=0.5,1,2, W=4,8; all b=0..W/2, 24 deterministic cells including smoke",
+  "reanalysis":"cap2,3,4 and aniso1,2, all 213 registered ordered cells. R uses odd root at b-1 where b>=1. State number eligible. No fitted constants, no selection on accuracy. Plot isotropic W=12,16,22,28 as in original Fig.1. No inference to a crossover.",
+  "resource":"single threaded CPU, 60 second cap per invocation, fixed records only"
+}

@@ -1,0 +1,9 @@
+{
+ "reason":"Scalability beyond planar geometry and reliability on rare detector events. Bound the omitted mass at each cut before consulting the reference.",
+ "slab":"Open 3 by 4 by 8 grid. Independent magnitudes and signs as current_grid1. Primary beta=.24. Matched paths, Bethe, total excess two, local b=1. Independent sequential transfer reference on 12-site frontier. Median absolute relative error. No fitting.",
+ "beta":[0.04,0.12,0.24,0.44],
+ "ensembles":["ferro","signed"],
+ "slab_seeds":"3170000+100*ensemble_index+[0,31]; pilot seed 821",
+ "detector":"S3 historical, deterministic b=0,1,2 with parities-only upper bound. Fixed b gate log(1+upper/error-lower-estimate) <= .05 if estimate positive. Also report sequential first passing b or abstain; cumulative counts include previous stages. No use of DP in inference. Exploratory, no tuning.",
+ "budget":"at most 10 minutes, 12 CPU processes"
+}

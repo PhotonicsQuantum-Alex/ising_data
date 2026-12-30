@@ -1,0 +1,42 @@
+{
+  "command": [
+    "scripts/analysis/cap_sweep.py",
+    "dev_artifacts/physics/aniso1",
+    "--device",
+    "cuda:1",
+    "--anisotropy",
+    "0.5",
+    "--widths",
+    "4",
+    "8",
+    "12",
+    "16",
+    "20",
+    "24"
+  ],
+  "run_id": "aniso1",
+  "git": "85c9338d01904d348f54b33786cc538fca68250f",
+  "start": 1798522925.3741307,
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "numpy": "2.4.4",
+  "torch": "2.11.0+cu128",
+  "platform": "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.35",
+  "device": "cuda:1",
+  "scheduled": 48,
+  "failed": 0,
+  "completed": 48,
+  "fingerprints": {
+    "cap_sweep.py": "5ff5f6ace37833c07437a259694f0fbd1356391ee25af45e77fca0658543052f",
+    "cap_spec.json": "b012d3c726ec5e925735f471da97d2b05b552aadf2a8d3f63016adfcd7791979",
+    "aniso_spec.json": "c42ca2d7157da4e7f49c040f95e3fb3753db132ad587e7bf966658915ccba508",
+    "tower_check.py": "d6f8684661f87f3e36ec42164120f853f6a899e9638e4cb36975935ccdb9f651",
+    "critical_check.py": "7b1b4ea399997c29f10aaa4b56d14e5d589341c483b4d5ee1b5c39f979c09212"
+  },
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "cuda": "12.8",
+  "end": 1798522950.697456,
+  "cpu": 26.300721,
+  "peak_kib": 1150864,
+  "bytes_gpu": 838991872,
+  "sha256": "4b66d36bc223f88496ba16da8b949bfcfaff9267cf974a235798a6b192e89c71"
+}

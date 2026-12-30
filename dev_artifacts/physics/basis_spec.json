@@ -1,0 +1,12 @@
+{
+ "task":"P3-BASIS",
+ "hypothesis":"Compare critical cut fluctuations with polar-factor predictions and compare gap accuracy after changing the stored basis at a fixed scalar budget. Exploratory, no inference of an optimal compressor.",
+ "extension":"After the W<=24 smoke and sweep, add W=28 for every b in the isotropic prefix sweep with cap_spec.json stopping rules. Separate from the original grid.",
+ "anisotropy":[0.5,1,2],
+ "moment_widths":[4,8,16,32,64,128,256,512,1024,2048],
+ "moment_check":"Use polar(B) for the unrestricted mean and variance and compare with explicit occupation probabilities at widths 4 and 8, tolerance 1e-9. Report corrections without fitting.",
+ "compression_widths":[4,8,12,16,20],
+ "compression":"Isotropic full even and odd states obtained independently by site flips. Verify roots against cap sweep within 1e-9, check parity. Best single central Schmidt cut by separate parity blocks. Common rank with total dense factor entries plus singular values <= storage of the two retained occupation vectors at each b. No comparison if rank zero. Report scalar counts, discarded weights, relative gap error by two Rayleigh quotients and a bound. No training, no multi-cut MPS cost claim.",
+ "other_checks":"Compare loops for S=0.5 and 2 as well as 1 against dense transfers at 4,8 and verify exact critical gap against Jacobi. Compare mu and pressure derivative formula. Deterministic CPU.",
+ "timeout_seconds":1200
+}

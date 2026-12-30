@@ -1,0 +1,25 @@
+{
+  "run_id": "basis1",
+  "start": 1798522650.8817623,
+  "command": [
+    "scripts/analysis/basis_check.py",
+    "dev_artifacts/physics/basis1"
+  ],
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "numpy": "2.4.4",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.35",
+  "git": "dea03cc0716f5fc7375d16556f76c10f9767b6f7",
+  "fingerprints": {
+    "basis_check.py": "762912df804b7a515e09a65c2514ba8c759601e71cafb03cfa817e7ecd7472e0",
+    "basis_spec.json": "441d50933ae1c6b55c8e66d44e45e005356e197f2ff82fb60bef5ad524b05ab6",
+    "raw.jsonl": "06d876cc8c13cf01a4664941b7de2edc8a4abd29964c4e7ac913811bd8254a35"
+  },
+  "scheduled": 35,
+  "completed": 35,
+  "failed": 0,
+  "end": 1798522673.347807,
+  "cpu": 22.613983806,
+  "peak_kib": 325228,
+  "sha256": "623d88f4ba2508193f354a6b44cf2cc01b8a5609fb5de28018aa94f12c180b61"
+}

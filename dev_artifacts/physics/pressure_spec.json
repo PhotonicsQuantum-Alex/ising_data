@@ -1,0 +1,10 @@
+{
+  "purpose": "Plot the A.16 thermodynamic pressure and marginal gain at isotropic criticality. The gain vanishes at saturation and diverges at zero. No fitted parameters or finite-width extrapolation.",
+  "method": "Parametrize by delta=v-w; compute p(w), d=p'(w), and P=p(w)+delta*d by adaptive quadrature. Add exact saturation and zero limits. Plot the slope only at positive density.",
+  "pilot_deltas": [0.001, 0.25, 2],
+  "checks": "Compare p and d against independent 40-decimal mpmath integration of the unshifted dispersion and its derivative. Absolute tolerance 1e-11. Check order and saturation.",
+  "max_delta": 3,
+  "points": 301,
+  "density_end": 0.19,
+  "threads": 1
+}

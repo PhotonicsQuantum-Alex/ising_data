@@ -1,0 +1,17 @@
+{
+  "task": "P3-cylinder",
+  "purpose": "Check critical cylinder A.9 against original transfer, then resolve the zero and first nonzero Fourier gap and the two endpoint weights.",
+  "temperature": "isotropic a=t=sqrt(2)-1",
+  "widths": [6, 8, 12, 16, 24, 32, 40],
+  "levels": [0, 1, 2],
+  "momenta": [0, 1],
+  "dense_smoke": [6,8],
+  "reference": "Build physical edge-parity matrices by enumerating all transverse edge subsets. Project odd matrices at momenta 0 and 2pi/W using translation orbits. Compare roots and squared singleton/vacuum Fourier overlaps to the pair calculation. Require absolute agreement below 1e-10 for smoke before larger widths.",
+  "precision": 80,
+  "tolerance": "1e-60",
+  "iterations": 1500,
+  "method": "Positive power iteration on truncated Fourier pair matrices using triangular factors. Stop when every componentwise quotient differs from its Perron estimate by less than the tolerance relative to the estimate. Check level-zero closed form and positive gaps. Numerical residuals do not certify transcendental rounding.",
+  "observables": "gamma=log(even root/odd root) per momentum, first nonconstant gap times W^2/(4 pi^2 D), ratios of squared amplitudes for normalized Fourier singletons to the squared even vacuum overlap, endpoint weights not rescaled by a gap factor",
+  "resources": "CPU only, single process and one BLAS thread, retain all skipped and failed cells",
+  "cpu_seconds": 240
+}

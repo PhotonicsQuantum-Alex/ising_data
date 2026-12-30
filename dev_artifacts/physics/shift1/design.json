@@ -1,0 +1,9 @@
+{
+  "hypothesis":"At fixed cross section, unit couplings and t=tanh(beta) down to zero, the difference of full and restricted scaled sector Perron roots divided by t^(4b+4) tends to c_r from perfect matchings. The rate shift gamma_b-gamma divided by that power tends to c_1-c_0. K2,K3,K4 at b=0 should give -1,0,3. At b=1 P4 is negative and K5 positive. Test the 3x3 open square independently.",
+  "pilot":"K2 first, verify direct root differences before proceeding",
+  "cases":[["K2",0],["K3",0],["K4",0],["P4",1],["K5",1],["grid3",1]],
+  "t_exponents":[2,4,8],
+  "digits":100,
+  "tolerance":"At t=1e-8 absolute discrepancy below 1e-4 on each of the three scaled coefficients. Nonzero limiting shifts must have the predicted sign. Preserve all rows, including failures.",
+  "access":"Local CPU, deterministic direct symmetric eigensolves on occupation masks, dihedral permutation orbits for grid3 only. Form transverse parity sums by enumerating edge subsets. No use of theoretical coefficients in matrix calculations."
+}

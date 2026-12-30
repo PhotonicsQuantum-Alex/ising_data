@@ -1,0 +1,36 @@
+{
+  "run_id": "reflection1",
+  "task_id": "reflection",
+  "start": 1798491381.4102633,
+  "command": [
+    "/root/miniconda3/envs/cape2027-final/bin/python",
+    "scripts/analysis/reflection.py"
+  ],
+  "git": "a165a385ad68b66cf4932ed0de4229c0e03e6912",
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "numpy": "2.4.4",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.35",
+  "fingerprints": {
+    "scripts/analysis/reflection.py": "651c10f5b898f004da636ffeed3524fe55f6531893300eb7a89b6256121a96d2",
+    "scripts/analysis/tower_check.py": "d6f8684661f87f3e36ec42164120f853f6a899e9638e4cb36975935ccdb9f651",
+    "scripts/analysis/critical_check.py": "7b1b4ea399997c29f10aaa4b56d14e5d589341c483b4d5ee1b5c39f979c09212",
+    "dev_artifacts/physics/reflection1/design.json": "63e0e3d6a3b419116b80da3bd1f4400d28989e491e29f2ca4ae3b47a9e754682",
+    "dev_artifacts/physics/tower1/raw.jsonl": "52dadc5f9ca173ec1799cdf852d02eb9c6fd2fb9bb8d614e2e8dce5837f86239",
+    "dev_artifacts/physics/tower1/runtime.json": "20533866b80723c94ef3082cd87af2244860b7a5f2e28da6bb18ba53829ebeb1"
+  },
+  "threads": 1,
+  "scheduled": 4,
+  "accepted": null,
+  "abstained": null,
+  "end": 1798491381.9151464,
+  "cpu": 0.714375903,
+  "peak_KiB": 83948,
+  "failed": 0,
+  "skipped": 0,
+  "completed": 4,
+  "status": "complete",
+  "outputs": {
+    "raw.jsonl": "2f2ecf91bca62b8f9da369187cff1791373c45f1d66df25470ac7fe28a33c8b5"
+  }
+}

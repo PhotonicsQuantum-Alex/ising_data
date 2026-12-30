@@ -1,0 +1,13 @@
+{
+ "study":"longitudinal decay v1",
+ "hypothesis":"At fixed cross-section the cut error changes the longitudinal log decay by a difference of parity-sector Perron shifts. Independent levels for the two sectors can also bracket the rate. Benchmarks are explicit analytic test cases.",
+ "cross_sections":[[8,1],[3,3]],
+ "pilot":[2,2],
+ "betas":[0.12,0.24,0.36,0.44],
+ "separations":[8,32,128,512],
+ "coupling":1.0,
+ "boundaries":"open cross section, row zero to row zero, h edges between consecutive planes, use plane layers, free ends; homogeneous ferromagnet",
+ "cap":"all b=0,...,floor(width/2), exact unrestricted transfer. Compute exact in log domain using independent sector normalizations. Compare decay shift, finite log bias and smallest tested b with relative error <=0.05 for each length. Dense symmetric eigenvalues, independent unreduced spin transfer validation on pilot.",
+ "precision":"check distinct signed cases within each geometry L6,10,14,slab and beta selected for smallest |correlation|, greatest Cut relative error and smallest |signed/unsigned|. Binary128 recompute in reverse vertex sweep, compare with stored longdouble. 12 processes at most.",
+ "budget":"<20 min CPU wall"
+}

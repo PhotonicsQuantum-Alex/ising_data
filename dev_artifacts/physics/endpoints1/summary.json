@@ -1,0 +1,41 @@
+{
+  "run_id": "endpoints1",
+  "task_id": "P3-endpoints",
+  "command": [
+    "/root/miniconda3/envs/cape2027-final/bin/python",
+    "scripts/analysis/endpoints.py",
+    "dev_artifacts/physics/endpoints1"
+  ],
+  "start": 1798494469.7925186,
+  "end": 1798494486.6597097,
+  "resources": {
+    "wall_seconds": 16.867191553115845,
+    "cpu_seconds": 17.026628134,
+    "peak_kib": 503520
+  },
+  "environment": [
+    "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.35",
+    "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "2.4.4",
+    "1.17.0"
+  ],
+  "commit": "90f7efc8c1aa4c4a2bfd3d3577dbf16039828ea5",
+  "fingerprints": {
+    "dev_artifacts/physics/endpoints_design.json": "7f99024e007e2d8cd4a513074d2b26fb3764954cb07b4444673b526137fd590d",
+    "scripts/analysis/endpoints.py": "ba72f9d802b1023962835a9de31326a1e60308f7ebe6b635e0884793dd3aaf88",
+    "scripts/analysis/critical_check.py": "7b1b4ea399997c29f10aaa4b56d14e5d589341c483b4d5ee1b5c39f979c09212",
+    "scripts/analysis/tower_check.py": "d6f8684661f87f3e36ec42164120f853f6a899e9638e4cb36975935ccdb9f651"
+  },
+  "scheduled": 16,
+  "completed": 16,
+  "failed": 0,
+  "skipped": 0,
+  "accepted": 0,
+  "abstained": 0,
+  "status": "completed",
+  "stop_reason": "all jobs",
+  "outputs": {
+    "dev_artifacts/physics/endpoints1/raw.jsonl": "982d53f13f9b6c0b7a675f70b67eae4e360a63ed26fadb0f9e95b2ada01168c6"
+  },
+  "log": "dev_artifacts/physics/endpoints1/summary.json"
+}

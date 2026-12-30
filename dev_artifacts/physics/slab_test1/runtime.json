@@ -1,0 +1,11 @@
+{
+  "scheduled": 256,
+  "failed": 0,
+  "abstained": 0,
+  "accepted": null,
+  "raw_sha256": "c35670aeec90577cfb8ace14f1431320ede64cf6b55dd2ab4edea7edbca6778e",
+  "wall": 1.2152833938598633,
+  "end": 1798485551.0890014,
+  "cpu": 13.128143999999999,
+  "peak_process_KiB": 75164
+}

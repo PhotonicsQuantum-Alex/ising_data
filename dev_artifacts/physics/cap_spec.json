@@ -1,0 +1,16 @@
+{
+  "task":"P3-CAP",
+  "hypothesis":"The first accurate cap is displaced at small W. Resolve the integer crossings directly, compare pressure loss and cut fluctuations, and test two possible horizontal scales without fitting or inferring a width law.",
+  "geometry":"open critical path, a=t=sqrt(2)-1. M=W for retained even partition fraction only",
+  "widths":[4,6,8,10,12,14,16,18,20,22,24,26],
+  "b":"0 through floor(W/2), both parities, no early exit at first pass",
+  "tolerances":[0.01,0.05,0.10],
+  "growth":["1","floor(log W)","floor(sqrt W)","floor(W^(2/3))"],
+  "abscissas":["2b/W","(2b-mu W)/sqrt(W log W)","(2b-E N)/sqrt(W)","W Delta_W"],
+  "controls":"Start with W=4,6,8 versus dense occupation eigensolves, square sums and cut moments. Require absolute discrepancies <1e-9. All widths full gap vs independent Jacobi, b=0 vs K, plus overlap with critical1.",
+  "method":"positive iteration, all free even end vectors and positive odd starts, binary64 componentwise Collatz ratios, inspect every 8 steps after M. Store convergence history. No random draw or split.",
+  "max_steps":1600,
+  "root_log_spread":2e-11,
+  "timeout_seconds":3600,
+  "status":"Deterministic finite-size test, not statistical confirmation of a scaling function. Preserve failures."
+}

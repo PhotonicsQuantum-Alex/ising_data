@@ -1,0 +1,34 @@
+{
+  "run_id": "tower1",
+  "task_id": "tower",
+  "start": 1798490581.0984588,
+  "command": [
+    "/root/miniconda3/envs/cape2027-final/bin/python",
+    "scripts/analysis/tower_check.py"
+  ],
+  "git": "d4e8e8a86da3865d97fc0e3b46eaa71ebbc060cc",
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "numpy": "2.4.4",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.35",
+  "fingerprints": {
+    "scripts/analysis/tower_check.py": "d6f8684661f87f3e36ec42164120f853f6a899e9638e4cb36975935ccdb9f651",
+    "scripts/analysis/critical_check.py": "7b1b4ea399997c29f10aaa4b56d14e5d589341c483b4d5ee1b5c39f979c09212",
+    "dev_artifacts/physics/tower1/design.json": "42c7967c68ed0ede16f1a73f26eb1fe8a6b699295db53a54e05f2b1d218b7809"
+  },
+  "threads": 1,
+  "scheduled": 55,
+  "accepted": null,
+  "abstained": null,
+  "end": 1798490582.3294148,
+  "cpu": 1.445282117,
+  "peak_KiB": 461884,
+  "failed": 0,
+  "skipped": 0,
+  "completed": 55,
+  "status": "complete",
+  "outputs": {
+    "raw.jsonl": "52dadc5f9ca173ec1799cdf852d02eb9c6fd2fb9bb8d614e2e8dce5837f86239",
+    "threshold.json": "4ac24bedf2754833b6d3e3a7a67a587f2eb186d994983d0000bd1a32d95ce98f"
+  }
+}
