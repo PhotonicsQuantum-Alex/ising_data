@@ -1,0 +1,18 @@
+Item,Input under dev_artifacts/physics,Analysis under scripts/analysis,Observable and selection
+Fig. 1a,Letter Eq. (1),threshold_plot.py,Illustrative graphs with b=1. No sampled values
+Fig. 1b-c,cap2 cap3 cap4 aniso1 aniso2,cap_report.py threshold_plot.py,First integer cap meeting each tolerance. Isotropic panels only
+Fig. 2a-b,width1/width.jsonl tower1/raw.jsonl,threshold_plot.py,Critical unrestricted and zero-pair gaps. Matrix-free b=1 odd eigenvalues in descending order
+Fig. 2c,profile1 window1,threshold_plot.py,Midpoint restricted over unrestricted at M=W and M=W^2/8
+Fig. S1,width1 critical1 including extension recovery recheck,figures.py,Completed runs only. Ordered unresolved full gaps remain missing
+Fig. S2,profile1,figures.py,Midpoint and integrated ratios at M=W on six common widths
+Fig. S3,basis1 cap2 cap3 cap4,cap_report.py figures.py,Polar-factor moments and fixed or floored pair caps
+Fig. S4,window1 profile1,figures.py,Distortion per site and temperature ratios after division by the corresponding bond weight
+Fig. S5 and Table S1,decay1/strip.jsonl,decay_tables.py figures.py,Log ratios and signed shifts relative to the complete b=4 transfer
+Fig. S6,pressure_spec.json,pressure_plot.py figures.py,Quadrature of A.16 at fixed transverse coupling. Derivative undefined at zero
+Fig. S7,cap2 cap3 cap4,bridge.py figures.py,Only b>=1 has an adjacent odd space. Four isotropic widths plotted
+Fig. S8,endpoints1 width1,figures.py,Three site pairs and seven scaled lengths per configuration. Full gap supplies the upper bound
+Fig. S9,cap2 cap3 cap4,cap_report.py figures.py,Isotropic caps and M=W even weight. Panel c uses bulk centering and d uses finite mean
+Table S2,cylinder1,cylinder_table.py,Three Fourier blocks at each of 21 width and cap combinations
+B.1,cap2 cap3 cap4 aniso1 aniso2,bridge.py,Dense identities at W=4 and 8
+B.3,tower1 reflection1,reflection1/report.py under dev_artifacts/physics,Ordered levels and reflection checks
+B.5,basis1 cap2 cap3 cap4,cap_report.py,Single-cut Schmidt factors compared at matched stored entry budgets
